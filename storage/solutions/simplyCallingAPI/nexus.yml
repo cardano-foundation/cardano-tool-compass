@@ -1,0 +1,3 @@
+name: "Gero Nexus"
+description: "Nexus is GeroWallet's managed multi-chain data and transaction API, offering REST and WebSocket access to Cardano blocks, addresses, UTxOs, stake accounts and market data, with multi-provider failover and a typed TypeScript SDK."
+url: "https://nexus.gerowallet.io/"

@@ -1,0 +1,3 @@
+name: "Iagon Insight"
+description: "Iagon Insight is a hosted Cardano data and transaction API, powered by Iagon Enterprise Compute, that gives access to UTxOs, balances, assets, transactions, staking accounts and stake pools, plus signed transaction submission, without running your own nodes or indexers."
+url: "https://insight.iagon.com/"
